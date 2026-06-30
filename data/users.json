@@ -2,11 +2,12 @@
   "config": {
     "documentTypes": ["CC", "CE"],
     "otpLength": 6,
-    "termsVersion": "1.0"
+    "termsVersion": "1.0",
+    "yopmailUrl": "https://yopmail.com"
   },
   "users": [
     {
-      "key": "default",
+      "key": "test-mock",
       "documentType": "CC",
       "documentNumber": "123456789",
       "name": "Juan",
@@ -16,12 +17,33 @@
       "otp": "123456"
     },
     {
-      "key": "ce-user",
+      "key": "ce-mock",
       "documentType": "CE",
       "documentNumber": "987654321",
       "name": "María",
       "lastName": "Gómez",
       "email": "maria.gomez@email.com",
+      "phone": "3007654321",
+      "otp": "654321"
+    },
+    {
+      "key": "default",
+      "documentType": "CC",
+      "documentNumber": "1017221475",
+      "name": "Juan",
+      "lastName": "Pérez",
+      "email": "pruebalogin@yopmail.com",
+      "yopmailUser": "pruebalogin",
+      "phone": "3001234567"
+    },
+    {
+      "key": "ce-user",
+      "documentType": "CE",
+      "documentNumber": "952675",
+      "name": "María",
+      "lastName": "Gómez",
+      "email": "pruebalogin2@yopmail.com",
+      "yopmailUser": "pruebalogin2",
       "phone": "3007654321"
     }
   ]

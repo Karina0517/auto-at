@@ -25,7 +25,7 @@ test.describe('Login - Ingreso con documento', () => {
   });
 
   test('Debe habilitar el botón Continuar con datos válidos', async ({ loginPage, testData }) => {
-    const user = testData.getUser('default');
+    const user = testData.getUser('test-mock');
     await loginPage.selectDocumentType(user.documentType);
     await loginPage.enterDocumentNumber(user.documentNumber);
     await loginPage.clickContinuar();

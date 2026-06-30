@@ -3,7 +3,7 @@ const { test, expect } = require('../../fixtures/auth.fixture');
 test.describe('Tus Datos - Pantalla de datos personales', () => {
 
   test.beforeEach(async ({ loginPage, otpPage, tusDatosPage, testData }) => {
-    const user = testData.getUser('default');
+    const user = testData.getUser('test-mock');
     await loginPage.goto();
     await loginPage.selectDocumentType(user.documentType);
     await loginPage.enterDocumentNumber(user.documentNumber);

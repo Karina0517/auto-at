@@ -4,3 +4,6 @@ playwright-report/
 *.log
 .vscode/
 screenshot*.png
+*.mp4
+*.mov
+*.avi

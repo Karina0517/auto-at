@@ -20,7 +20,16 @@ module.exports = defineConfig({
         channel: 'chrome',
         headless: false,
         launchOptions: {
-          args: ['--no-sandbox', '--disable-web-security']
+          args: [
+            '--no-sandbox',
+            '--disable-web-security',
+            '--disable-notifications',
+            '--disable-popup-blocking',
+            '--disable-features=TranslateUI'
+          ]
+        },
+        contextOptions: {
+          permissions: []
         }
       }
     },
@@ -33,7 +42,9 @@ module.exports = defineConfig({
           args: [
             '--no-sandbox',
             '--disable-web-security',
-            '--disable-features=IsolateOrigins',
+            '--disable-notifications',
+            '--disable-popup-blocking',
+            '--disable-features=IsolateOrigins,TranslateUI',
             '--disable-site-isolation-trials',
             '--headless=new',
             '--use-gl=angle',

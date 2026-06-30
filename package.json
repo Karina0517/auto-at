@@ -11,6 +11,8 @@
     "test:headed:login": "npx playwright test tests/login --project=headed",
     "test:headed:datos": "npx playwright test tests/datos --project=headed",
     "test:headed:checkout": "npx playwright test tests/checkout --project=headed",
+    "test:completo": "npx playwright test tests/completo --project=chromium",
+    "test:headed:completo": "npx playwright test tests/completo --project=headed",
     "test:debug": "npx playwright test --debug",
     "report": "npx playwright show-report"
   },
