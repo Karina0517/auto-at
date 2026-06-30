@@ -1,0 +1,28 @@
+{
+  "config": {
+    "documentTypes": ["CC", "CE"],
+    "otpLength": 6,
+    "termsVersion": "1.0"
+  },
+  "users": [
+    {
+      "key": "default",
+      "documentType": "CC",
+      "documentNumber": "123456789",
+      "name": "Juan",
+      "lastName": "Pérez",
+      "email": "juan.perez@email.com",
+      "phone": "3001234567",
+      "otp": "123456"
+    },
+    {
+      "key": "ce-user",
+      "documentType": "CE",
+      "documentNumber": "987654321",
+      "name": "María",
+      "lastName": "Gómez",
+      "email": "maria.gomez@email.com",
+      "phone": "3007654321"
+    }
+  ]
+}

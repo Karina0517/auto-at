@@ -1,0 +1,20 @@
+{
+  "name": "atendido-auto",
+  "version": "1.0.0",
+  "description": "Automatización Playwright para app Flutter Web - Éxito Atendido",
+  "scripts": {
+    "test": "npx playwright test --project=chromium",
+    "test:headed": "npx playwright test --project=headed",
+    "test:login": "npx playwright test tests/login --project=chromium",
+    "test:datos": "npx playwright test tests/datos --project=chromium",
+    "test:checkout": "npx playwright test tests/checkout --project=chromium",
+    "test:headed:login": "npx playwright test tests/login --project=headed",
+    "test:headed:datos": "npx playwright test tests/datos --project=headed",
+    "test:headed:checkout": "npx playwright test tests/checkout --project=headed",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.0"
+  }
+}
