@@ -1,0 +1,18 @@
+{
+  "fashion": {
+    "plu": ["1002286842", "1734592127"],
+    "expectsVariantSheet": true
+  },
+  "combo": {
+    "plu": ["1366900", "6450"]
+  },
+  "gift": {
+    "plu": ["10567", "6450"],
+    "note": "Escenario común: 1 solo obsequio. Casos de 2 obsequios solo si se logran configurar 2 PLU."
+  },
+  "coupons": {
+    "fixedAmount": "dsctofijo30mil",
+    "percentage": "30fijoplu",
+    "invalid": "CUPON-FALSO-QA"
+  }
+}

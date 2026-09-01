@@ -67,6 +67,11 @@ class FlutterHelpers {
     await this.waitForAppReady();
   }
 
+  async waitForBottomSheet(selector = '[role="dialog"], [role="alertdialog"]', { state = 'visible', timeout = 10000, settleMs = 600 } = {}) {
+    await this.page.locator(selector).first().waitFor({ state, timeout }).catch(() => {});
+    await this.page.waitForTimeout(settleMs);
+  }
+
   async takeScreenshot(name) {
     await this.page.screenshot({ path: `test-results/screenshots/${name}.png`, fullPage: true });
   }
